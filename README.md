@@ -22,7 +22,6 @@ I am a physical chemist at the University of Duisburg-Essen. I study surfaces an
 ## Selected scientific software and datasets
 
 - [single-atom-diffusion-web-app](https://github.com/ddiesing/single-atom-diffusion-web-app) implements a Monte Carlo simulation of a silver adatom on Ag(111), based on the teaching experiment described by Meyburg and Diesing (2017).
-- [bode_fit](https://github.com/ddiesing/bode_fit) provides analytical fitting functions for electrochemical impedance data in Bode plots.
 - [water](https://github.com/ddiesing/water) contains measurements of aqueous solutions, including conductivity and its temperature dependence.
 - [electrochemistry](https://github.com/ddiesing/electrochemistry) brings together electrochemical datasets and analyses.
 - [universal_indicator_conductivity](https://github.com/ddiesing/universal_indicator_conductivity) contains conductivity and indicator measurements.
